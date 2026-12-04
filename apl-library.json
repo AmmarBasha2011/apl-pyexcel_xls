@@ -1,0 +1,20 @@
+{
+  "name": "pyexcel_xls",
+  "package": "pyexcel-xls",
+  "version": "1.0.0",
+  "title": "مكتبة pyexcel_xls — مكتبة pyexcel_xls للغة APL للغة APL",
+  "description": "مكتبة pyexcel_xls للغة APL. كلمات عربية للغة APL تلف حزمة pyexcel_xls.",
+  "entry": "pyexcel_xls_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyexcel-xls"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyexcel_xls"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyexcel_xls"
+}
